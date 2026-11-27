@@ -1,0 +1,263 @@
+{
+  "fecha": "2026-11-27T17:41:19.952Z",
+  "unidad": 1,
+  "hardware_desconectado_declarado": true,
+  "prueba": "transporte con gestos sintéticos",
+  "salud": {
+    "api": true,
+    "rds": true
+  },
+  "catalogo": [
+    {
+      "id_comando": 1,
+      "codigo": 1,
+      "nombre": "AVANZAR",
+      "activo": true
+    },
+    {
+      "id_comando": 2,
+      "codigo": 2,
+      "nombre": "RETROCEDER",
+      "activo": true
+    },
+    {
+      "id_comando": 3,
+      "codigo": 3,
+      "nombre": "GIRAR_IZQUIERDA",
+      "activo": true
+    },
+    {
+      "id_comando": 4,
+      "codigo": 4,
+      "nombre": "GIRAR_DERECHA",
+      "activo": true
+    },
+    {
+      "id_comando": 5,
+      "codigo": 5,
+      "nombre": "SUBIR_BRAZO",
+      "activo": true
+    },
+    {
+      "id_comando": 6,
+      "codigo": 6,
+      "nombre": "BAJAR_BRAZO",
+      "activo": true
+    },
+    {
+      "id_comando": 7,
+      "codigo": 7,
+      "nombre": "ABRIR_PALA",
+      "activo": true
+    },
+    {
+      "id_comando": 8,
+      "codigo": 8,
+      "nombre": "CERRAR_PALA",
+      "activo": true
+    },
+    {
+      "id_comando": 9,
+      "codigo": 9,
+      "nombre": "DETENER",
+      "activo": true
+    },
+    {
+      "id_comando": 10,
+      "codigo": 10,
+      "nombre": "LUZ",
+      "activo": true
+    },
+    {
+      "id_comando": 11,
+      "codigo": 11,
+      "nombre": "SONIDO",
+      "activo": true
+    }
+  ],
+  "movimientos": [
+    {
+      "comando": "AVANZAR",
+      "id_comando": 1,
+      "codigo": 1,
+      "http": 201,
+      "tipo_wss": "estado",
+      "origen": "MANUAL",
+      "id_evento": "722a3c0d-1608-4cb2-9c5a-1d36d63dd4be",
+      "fecha_backend": "2026-11-27T17:41:58",
+      "observador_independiente": true
+    },
+    {
+      "comando": "DETENER",
+      "id_comando": 9,
+      "codigo": 9,
+      "http": 201,
+      "tipo_wss": "estado",
+      "origen": "MANUAL",
+      "id_evento": "59e37e80-c2cb-406f-ae29-735c2a9f2558",
+      "fecha_backend": "2026-11-27T17:41:58",
+      "observador_independiente": true
+    },
+    {
+      "comando": "RETROCEDER",
+      "id_comando": 2,
+      "codigo": 2,
+      "http": 201,
+      "tipo_wss": "estado",
+      "origen": "MANUAL",
+      "id_evento": "09b9d03e-fe96-409f-90c7-636d17ad210d",
+      "fecha_backend": "2026-11-27T17:41:59",
+      "observador_independiente": true
+    },
+    {
+      "comando": "DETENER",
+      "id_comando": 9,
+      "codigo": 9,
+      "http": 201,
+      "tipo_wss": "estado",
+      "origen": "MANUAL",
+      "id_evento": "a78d7b6d-1974-4e79-b11a-ab4dd3254763",
+      "fecha_backend": "2026-11-27T17:41:59",
+      "observador_independiente": true
+    },
+    {
+      "comando": "GIRAR_IZQUIERDA",
+      "id_comando": 3,
+      "codigo": 3,
+      "http": 201,
+      "tipo_wss": "estado",
+      "origen": "MANUAL",
+      "id_evento": "293feae1-37bc-41b9-a585-be86134e627a",
+      "fecha_backend": "2026-11-27T17:41:59",
+      "observador_independiente": true
+    },
+    {
+      "comando": "DETENER",
+      "id_comando": 9,
+      "codigo": 9,
+      "http": 201,
+      "tipo_wss": "estado",
+      "origen": "MANUAL",
+      "id_evento": "c010bfb5-eda7-4983-bebb-efaffb63f110",
+      "fecha_backend": "2026-11-27T17:41:59",
+      "observador_independiente": true
+    },
+    {
+      "comando": "GIRAR_DERECHA",
+      "id_comando": 4,
+      "codigo": 4,
+      "http": 201,
+      "tipo_wss": "estado",
+      "origen": "MANUAL",
+      "id_evento": "ae8c28c5-4c78-4010-b164-cecf2857f8c1",
+      "fecha_backend": "2026-11-27T17:41:59",
+      "observador_independiente": true
+    },
+    {
+      "comando": "DETENER",
+      "id_comando": 9,
+      "codigo": 9,
+      "http": 201,
+      "tipo_wss": "estado",
+      "origen": "MANUAL",
+      "id_evento": "7f261d2a-0c5d-4a0a-82e9-bb9236b93f1c",
+      "fecha_backend": "2026-11-27T17:41:59",
+      "observador_independiente": true
+    },
+    {
+      "comando": "SUBIR_BRAZO",
+      "id_comando": 5,
+      "codigo": 5,
+      "http": 201,
+      "tipo_wss": "estado",
+      "origen": "MANUAL",
+      "id_evento": "673a8de5-410f-40c4-a45f-515dcfc528a2",
+      "fecha_backend": "2026-11-27T17:42:00",
+      "observador_independiente": true
+    },
+    {
+      "comando": "DETENER",
+      "id_comando": 9,
+      "codigo": 9,
+      "http": 201,
+      "tipo_wss": "estado",
+      "origen": "MANUAL",
+      "id_evento": "1f9c9ad0-23af-45b8-8051-c787f226d876",
+      "fecha_backend": "2026-11-27T17:42:00",
+      "observador_independiente": true
+    },
+    {
+      "comando": "BAJAR_BRAZO",
+      "id_comando": 6,
+      "codigo": 6,
+      "http": 201,
+      "tipo_wss": "estado",
+      "origen": "MANUAL",
+      "id_evento": "34262183-cbb1-4d3b-abea-f314553762f1",
+      "fecha_backend": "2026-11-27T17:42:00",
+      "observador_independiente": true
+    },
+    {
+      "comando": "DETENER",
+      "id_comando": 9,
+      "codigo": 9,
+      "http": 201,
+      "tipo_wss": "estado",
+      "origen": "MANUAL",
+      "id_evento": "a461f6be-3b3b-4450-b6c1-58a51d658bc4",
+      "fecha_backend": "2026-11-27T17:42:00",
+      "observador_independiente": true
+    },
+    {
+      "comando": "ABRIR_PALA",
+      "id_comando": 7,
+      "codigo": 7,
+      "http": 201,
+      "tipo_wss": "estado",
+      "origen": "MANUAL",
+      "id_evento": "a8c3b2e2-4c51-4d6e-9277-4b084b5bb32b",
+      "fecha_backend": "2026-11-27T17:42:00",
+      "observador_independiente": true
+    },
+    {
+      "comando": "DETENER",
+      "id_comando": 9,
+      "codigo": 9,
+      "http": 201,
+      "tipo_wss": "estado",
+      "origen": "MANUAL",
+      "id_evento": "bb9f7260-73f1-4f8b-ab3c-48da455a8ba3",
+      "fecha_backend": "2026-11-27T17:42:01",
+      "observador_independiente": true
+    },
+    {
+      "comando": "CERRAR_PALA",
+      "id_comando": 8,
+      "codigo": 8,
+      "http": 201,
+      "tipo_wss": "estado",
+      "origen": "MANUAL",
+      "id_evento": "dfd55249-5043-4b23-adc6-dc3336ca2208",
+      "fecha_backend": "2026-11-27T17:42:01",
+      "observador_independiente": true
+    },
+    {
+      "comando": "DETENER",
+      "id_comando": 9,
+      "codigo": 9,
+      "http": 201,
+      "tipo_wss": "estado",
+      "origen": "MANUAL",
+      "id_evento": "40a4860c-949e-4bbc-baeb-77c5d386da96",
+      "fecha_backend": "2026-11-27T17:42:01",
+      "observador_independiente": true
+    }
+  ],
+  "vehiculo": {
+    "id_vehiculo": 1,
+    "nombre": "Excavadora IoT"
+  },
+  "dos_conexiones_wss": true,
+  "resultado": "correcto",
+  "liberacion": true
+}

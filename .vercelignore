@@ -1,0 +1,7 @@
+docs/
+evidence/
+tests/
+tools/
+README.md
+.env
+.env.*
